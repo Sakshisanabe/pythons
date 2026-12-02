@@ -1,0 +1,1 @@
+print(" im inside the index.py file")
